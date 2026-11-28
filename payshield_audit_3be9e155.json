@@ -1,0 +1,15 @@
+{
+  "type": "UPI Deep Link",
+  "payload": "upi://pay?pa=sbi-cashback-desk@ybl&pn=SBI+Rewards&am=7500&tn=Enter+UPI+PIN+to+receive+cashback",
+  "payload_hash": "3be9e155625d3e3ca2f92510562c529a1278eda2d8d68c35a5f9cd1147c66e91",
+  "vpa": "sbi-cashback-desk@ybl",
+  "payee_name": "SBI Rewards",
+  "amount": "\u20b97500",
+  "note": "Enter UPI PIN to receive cashback",
+  "mcc": "Uncategorized (P2P)",
+  "risk_score": 95,
+  "indicators": [
+    "Deceptive keyword in recipient VPA: 'sbi-cashback-desk@ybl'",
+    "Reverse-charge scam exploit in transaction note ('Enter UPI PIN to receive cashback'). Attackers trick users into entering MPIN to 'receive' money."
+  ]
+}

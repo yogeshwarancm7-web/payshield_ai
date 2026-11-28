@@ -1,0 +1,13 @@
+{
+  "type": "UPI Deep Link",
+  "payload": "upi://pay?pa=scammer99@ybl&pn=Refund+Desk&am=5000&tn=Claim",
+  "payload_hash": "43bd0704b661e92891a4e7a9b5c9ade7384077b2f05b050cd1ac8fcef0b58c61",
+  "vpa": "scammer99@ybl",
+  "payee_name": "Refund Desk",
+  "amount": "\u20b95000",
+  "note": "Claim",
+  "risk_score": 50,
+  "indicators": [
+    "Reverse-charge scam signature in remark ('Claim'). Attackers trick victims into submitting MPIN to receive funds."
+  ]
+}
